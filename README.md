@@ -111,6 +111,7 @@ You do not need to install or run anything yourself.
   logic, parameters and return
 - [Part 14](https://shrek696.github.io/DuckExplains-14/): RAM, storage, cache,
   local storage and sessions
+- [Part 16](https://shrek696.github.io/DuckExplains-16/): how code becomes an app
 
 ---
 
