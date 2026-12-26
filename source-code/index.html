@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<!--
+==============================================================
+   _   _ _____ __  __ _
+  | | | |_   _|  \/  | |
+  | |_| | | | | |\/| | |
+  |  _  | | | | |  | | |___
+  |_| |_| |_| |_|  |_|_____|
+
+  WHAT IS ON THE PAGE: text, buttons and the duck
+==============================================================
+
+  In this file, from top to bottom:
+  1. Page info     the title, and where the look and taps live
+  2. Drawings      the duck and the small pictures
+  3. Home button   back to the start page
+  4. Card 1        The duck wants to make fries
+  5. Card 2        Source code = instructions written by programmers
+  6. Card 3        Where can you find source code?
+  7. Card 4        Code or result?
+  8. Card 5        Which one is source code?
+  9. Card 6        Source code = human-readable program instructions
+  10. Dots + arrow where you are, and the next card
+
+  Try it: change a question and reload the page.
+==============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="What is source code? Tap and swipe to learn.">
+  <meta name="theme-color" content="#000000">
+  <title>What is source code?</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<svg class="drawings" width="0" height="0" aria-hidden="true">
+  <defs>
+    <symbol id="duck" viewBox="0 -26 240 236">
+      <path class="duck-body" d="M22 96C22 84 34 82 42 92C58 110 84 112 104 100C88 76 96 30 140 28C184 28 198 68 182 98C210 122 206 174 160 192C104 210 28 188 22 96Z"/>
+      <path d="M24 120C60 176 150 184 198 138C196 164 184 183 160 192C108 210 38 192 24 120Z" fill="#000" opacity=".17"/>
+      <path d="M66 134C84 116 126 116 142 138C130 168 86 172 66 134Z" fill="#000" opacity=".13"/>
+      <path d="M110 58C114 44 126 36 140 36" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+      <path d="M180 72C200 66 220 72 224 82C212 94 192 96 178 92Z" fill="#ff8a1f"/>
+      <path d="M182 84C198 86 212 85 224 82C212 94 192 96 178 92Z" fill="#c95a00"/>
+      <path d="M112 54L196 54L192 74C188 84 172 84 166 70L160 66L154 70C150 88 128 88 124 72L122 62L112 60Z" fill="#0b0d14" stroke="#0b0d14" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M132 76L140 60M174 74L181 60" stroke="#3fd8ff" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+
+    <g id="box-back">
+      <path class="box-inside" d="M72 204H328L360 246H40Z"/>
+      <path class="box-edge" d="M72 204H328L334 212H66Z"/>
+    </g>
+    <g id="box-front">
+      <path class="box-side" d="M40 240H360V366Q360 380 346 380H54Q40 380 40 366Z"/>
+      <path d="M40 336C130 356 270 356 360 336V366Q360 380 346 380H54Q40 380 40 366Z" fill="#000" opacity=".17"/>
+      <path class="box-edge" d="M34 240H366V252H34Z"/>
+      <path d="M130 278L272 272L275 338L133 344Z" fill="#fff"/>
+    </g>
+    <g id="box-lid">
+      <path class="box-edge" d="M72 200H328L372 238H28Z"/>
+      <path class="box-side" d="M28 238H372V268Q372 274 366 274H34Q28 274 28 268Z"/>
+      <path d="M28 262H372V268Q372 274 366 274H34Q28 274 28 268Z" fill="#000" opacity=".17"/>
+      <path d="M176 200H224L230 238V274H170V238Z" fill="#fff" opacity=".55"/>
+    </g>
+    <clipPath id="box-walls"><path d="M-400 -600H800V374H-400Z"/></clipPath>
+
+    <symbol id="book" viewBox="0 0 100 100"><path d="M20 78H86V92H20Q12 92 12 85Q12 78 20 78Z" fill="#fff"/><path d="M22 85H84" fill="none" stroke="#b9bcc4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4H80Q88 4 88 12V80H22Q12 80 12 88V14Q12 4 22 4Z" fill="#7c9cff"/><path d="M22 4H25V80H22Q12 80 12 88V14Q12 4 22 4Z" fill="#000" opacity=".17"/><path d="M12 86Q12 96 22 96H84Q88 96 88 92H22Q16 92 16 86Z" fill="#7c9cff"/><path d="M12 86Q12 96 22 96H84Q88 96 88 92H22Q16 92 16 86Z" fill="#000" opacity=".17"/><path d="M37.6 23.8Q37.6 24 36.1 24Q34.5 24 34.5 23.8V13.4Q34.5 12.8 35.1 12.8H38.2Q42.4 12.8 42.4 16.1Q42.4 17.1 42 17.9Q41.6 18.7 40.9 19.2L43 22.5Q42.8 22.9 42.1 23.4Q41.2 24.1 40.5 24.1Q39.9 24.1 39.6 23.6L38.1 20.1H37.6ZM37.6 15.6V18H37.7Q39.2 18 39.2 16.8Q39.2 16.2 38.9 15.9Q38.6 15.6 37.9 15.6ZM50 23.6Q48.9 24.2 47.4 24.2Q45.8 24.2 44.7 23.1Q43.6 22 43.6 20.1Q43.6 18.2 44.7 17Q45.7 15.8 47.3 15.8Q48.9 15.8 49.8 16.7Q50.6 17.5 50.6 18.6Q50.6 21.2 47.7 21.2H46.6Q46.6 21.7 46.8 21.9Q47.1 22.1 47.6 22.1Q48.7 22.1 49.7 21.6Q49.8 21.6 49.9 21.8Q50.3 22.5 50.3 23Q50.3 23.4 50 23.6ZM48 18.9Q48 18.3 47.3 18.3Q47 18.3 46.8 18.5Q46.6 18.6 46.6 19V19.5H47.4Q48 19.5 48 18.9ZM54.3 20Q54.3 21.6 55.5 21.6Q56.3 21.6 56.8 21.3Q57 21.3 57.2 22.1Q57.3 22.9 57.3 23.2Q57.3 23.5 57.2 23.6Q56.4 24.2 54.9 24.2Q53.4 24.2 52.4 23.1Q51.4 22 51.4 20.1Q51.4 18.2 52.4 17Q53.4 15.8 55.1 15.8Q56.8 15.8 57.4 16.7Q57.6 16.8 57.6 17.2Q57.6 17.5 57.5 18Q57.2 19 56.7 19.2Q56.6 19.2 56.5 19.2Q56.4 19.2 56.2 19Q55.6 18.4 55.2 18.4Q54.9 18.4 54.6 18.8Q54.3 19.2 54.3 20ZM61.4 23.9Q61.4 24 59.9 24Q58.5 24 58.5 23.9V16.1Q58.5 16 59.9 16Q61.4 16 61.4 16ZM61.4 15.1Q61.4 15.2 59.9 15.2Q58.5 15.2 58.5 15.1V12.8Q58.5 12.7 59.9 12.7Q61.4 12.7 61.4 12.8ZM66.3 26.9Q66.3 27 64.9 27Q63.5 27 63.5 26.9V18.7H63Q62.6 18.7 62.5 18Q62.4 17.7 62.4 17.4Q62.4 17 62.6 16.6Q63 15.9 63.7 15.9Q64.1 15.9 64.5 16.1Q64.9 16.3 65.1 16.5Q65.2 16.7 65.2 16.7Q66.3 15.9 67.5 15.9Q68.8 15.9 69.7 16.8Q70.6 17.8 70.6 19.8Q70.6 21.8 69.7 23Q68.8 24.1 67.4 24.1Q66.8 24.1 66.3 24ZM66.9 18.7Q66.7 18.7 66.4 18.8V21.7Q66.7 21.7 66.8 21.7Q67 21.7 67.1 21.7Q67.8 21.6 67.8 20Q67.8 18.7 66.9 18.7ZM77.8 23.6Q76.8 24.2 75.2 24.2Q73.6 24.2 72.5 23.1Q71.4 22 71.4 20.1Q71.4 18.2 72.5 17Q73.5 15.8 75.1 15.8Q76.7 15.8 77.6 16.7Q78.5 17.5 78.5 18.6Q78.5 21.2 75.5 21.2H74.4Q74.4 21.7 74.6 21.9Q74.9 22.1 75.4 22.1Q76.5 22.1 77.5 21.6Q77.6 21.6 77.7 21.8Q78.1 22.5 78.1 23Q78.1 23.4 77.8 23.6ZM75.8 18.9Q75.8 18.3 75.1 18.3Q74.8 18.3 74.6 18.5Q74.4 18.6 74.4 19V19.5H75.2Q75.8 19.5 75.8 18.9Z" fill="#fff"/><g transform="translate(35 30) scale(0.43)"><path d="M24 60L17 22M36 58L33 10M49 58L51 18M61 58L67 8M75 60L84 24" stroke="#ffd91a" stroke-width="12" stroke-linecap="square"/><path d="M42 58L43 26M57 58L58 30" stroke="#ffb92e" stroke-width="9" stroke-linecap="square"/><path d="M12 42Q50 66 88 42L79 91Q78 96 72 96H28Q22 96 21 91Z" fill="#ff4438"/><path d="M18 78Q50 88 82 78L79 91Q78 96 72 96H28Q22 96 21 91Z" fill="#000" opacity=".17"/></g></symbol>
+    <symbol id="openBook" viewBox="0 0 100 100"><path d="M8 18H92Q98 18 98 24V80Q98 86 92 86H8Q2 86 2 80V24Q2 18 8 18Z" fill="#7c9cff"/><path d="M2 76H98V80Q98 86 92 86H8Q2 86 2 80Z" fill="#000" opacity=".17"/><path d="M50 20Q32 10 8 14V76Q32 72 50 81ZM50 20Q68 10 92 14V76Q68 72 50 81Z" fill="#fff"/><path d="M50 20Q46 18 42 16.5V77.4Q46 79 50 81Z" fill="#000" opacity=".13"/><g transform="translate(12 29) scale(0.29)"><path d="M24 60L17 22M36 58L33 10M49 58L51 18M61 58L67 8M75 60L84 24" stroke="#ffd91a" stroke-width="12" stroke-linecap="square"/><path d="M42 58L43 26M57 58L58 30" stroke="#ffb92e" stroke-width="9" stroke-linecap="square"/><path d="M12 42Q50 66 88 42L79 91Q78 96 72 96H28Q22 96 21 91Z" fill="#ff4438"/><path d="M18 78Q50 88 82 78L79 91Q78 96 72 96H28Q22 96 21 91Z" fill="#000" opacity=".17"/></g><path d="M59 34Q71 29 83 30M59 47Q71 42 83 43M59 60Q67 56 75 56" fill="none" stroke="#b9bcc4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="fries" viewBox="0 0 100 100"><path d="M24 60L17 22M36 58L33 10M49 58L51 18M61 58L67 8M75 60L84 24" stroke="#ffd91a" stroke-width="12" stroke-linecap="square"/><path d="M42 58L43 26M57 58L58 30" stroke="#ffb92e" stroke-width="9" stroke-linecap="square"/><path d="M12 42Q50 66 88 42L79 91Q78 96 72 96H28Q22 96 21 91Z" fill="#ff4438"/><path d="M18 78Q50 88 82 78L79 91Q78 96 72 96H28Q22 96 21 91Z" fill="#000" opacity=".17"/></symbol>
+    <symbol id="editor" viewBox="0 0 100 100"><rect x="4" y="8" width="92" height="84" rx="10" fill="#24262d" stroke="#b9bcc4" stroke-width="4"/><path d="M2 28V18Q2 6 14 6H86Q98 6 98 18V28Z" fill="#b9bcc4"/><circle cx="15" cy="17" r="4" fill="#ff4438"/><circle cx="27" cy="17" r="4" fill="#ffd91a"/><circle cx="39" cy="17" r="4" fill="#4fdc6b"/><path d="M15 41H16M15 54H16M15 67H16M15 80H16" fill="none" stroke="#7d8798" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M29 41H42M29 80H36" fill="none" stroke="#ff8ad0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M54 41H74M38 67H52" fill="none" stroke="#3fd8ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 54H56M64 67H82" fill="none" stroke="#ffd91a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M68 54H76" fill="none" stroke="#4fdc6b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="file" viewBox="0 0 100 100"><path d="M26 4H62L84 26V88Q84 96 76 96H26Q18 96 18 88V12Q18 4 26 4Z" fill="#fff" stroke="#b9bcc4" stroke-width="4"/><path d="M62 4L84 26H68Q62 26 62 20Z" fill="#b9bcc4"/><g transform="translate(14.5 11) scale(0.73)"><path d="M34 46L20 60L34 74M66 46L80 60L66 74M55 43L45 77" fill="none" stroke="#3f8cff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M30 82H71" fill="none" stroke="#b9bcc4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="picture" viewBox="0 0 100 100"><rect x="4" y="12" width="92" height="76" rx="12" fill="#fff"/><rect x="13" y="21" width="74" height="58" rx="5" fill="#3fd8ff"/><path d="M35.1 58.5Q35.1 59 32.2 59Q29.3 59 29.3 58.5V51.8H25.2V58.5Q25.2 59 22.3 59Q19.3 59 19.3 58.5V39.3Q19.3 38.7 22.3 38.7Q25.2 38.7 25.2 39.3V46.1H29.3V39.3Q29.3 38.9 30.7 38.8Q31.5 38.7 32.2 38.7L33.7 38.8Q35.1 38.9 35.1 39.3ZM48.8 58.2Q47 59.3 44.1 59.3Q41.3 59.3 39.3 57.3Q37.3 55.4 37.3 51.9Q37.3 48.4 39.2 46.3Q41.1 44.2 44 44.2Q46.9 44.2 48.5 45.7Q50.1 47.2 50.1 49.3Q50.1 54 44.7 54H42.7Q42.7 54.9 43.2 55.2Q43.7 55.5 44.6 55.5Q46.6 55.5 48.4 54.6Q48.5 54.6 48.7 55Q49.4 56.2 49.4 57.1Q49.4 58 48.8 58.2ZM45.2 49.8Q45.2 48.6 44 48.6Q43.5 48.6 43.1 49Q42.7 49.3 42.7 49.9V50.8H44.3Q45.2 50.8 45.2 49.8ZM57.3 58.8Q57.3 59 54.3 59Q52 59 52 58.8V39Q52 38.6 54.8 38.6Q57.3 38.7 57.3 38.9ZM65.1 58.8Q65.1 59 62.2 59Q59.9 59 59.9 58.8V39Q59.9 38.6 62.7 38.6Q65.1 38.7 65.1 38.9ZM69 57.3Q67.2 55.3 67.2 51.8Q67.2 48.2 69 46.2Q70.8 44.2 73.9 44.2Q77 44.2 78.8 46.2Q80.6 48.2 80.6 51.8Q80.6 55.3 78.8 57.3Q77 59.3 73.9 59.3Q70.8 59.3 69 57.3ZM73.9 49.1Q72.3 49.1 72.3 51.7Q72.3 54.4 73.9 54.4Q75.6 54.4 75.6 51.7Q75.6 49.1 73.9 49.1Z" fill="#0b0d14"/></symbol>
+  </defs>
+</svg>
+
+<a class="home-button" href="../index.html" aria-label="Start page">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11L12 4L20 11V20H14V14H10V20H4Z" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/></svg>
+</a>
+
+<main id="feed" tabindex="0" aria-label="Lesson: what is source code?">
+
+  <section id="card-1">
+    <h1>The duck wants to make fries</h1>
+    <button class="scene-button" aria-label="Tap the book">
+      <svg class="scene" viewBox="0 0 400 270" role="img" aria-label="Open the recipe. Cut, fry, serve.">
+      <g class="hopper"><use href="#duck" x="-7" y="27" width="185" height="185"/></g><g class="before"><use href="#book" x="151" y="69" width="186" height="186"/><use href="#fries" x="270" y="2" width="109" height="109"/></g><g class="after appear"><use href="#openBook" x="150" y="25" width="245" height="245"/><g class="steps"><rect x="169" y="94" width="208" height="122" rx="8" fill="#fff"/><text class="number-word ink" x="273" y="126" font-size="30" translate="no">1. Cut</text><text class="number-word ink" x="273" y="162" font-size="30" translate="no">2. Fry</text><text class="number-word ink" x="273" y="198" font-size="30" translate="no">3. Serve</text></g></g>
+    </svg>
+    </button>
+    <p id="card-1-text" aria-live="polite">Tap the book</p>
+  </section>
+
+  <section id="card-2">
+    <h2>Source code = instructions written by programmers</h2>
+    <svg class="scene" viewBox="0 0 400 284" role="img" aria-label="The duck points at print Hello in a Python file.">
+      <g class="before"><g class="hopper"><use href="#duck" x="-8" y="38" width="195" height="195"/></g><use href="#openBook" x="150" y="25" width="245" height="245"/><g class="steps"><rect x="169" y="94" width="208" height="122" rx="8" fill="#fff"/><text class="number-word ink" x="273" y="126" font-size="30" translate="no">1. Cut</text><text class="number-word ink" x="273" y="162" font-size="30" translate="no">2. Fry</text><text class="number-word ink" x="273" y="198" font-size="30" translate="no">3. Serve</text></g></g><g class="after appear"><rect x="1" y="0" width="398" height="95" rx="14" fill="#343746"/><rect x="4" y="29" width="392" height="63" rx="10" fill="#151921"/><circle cx="18" cy="15" r="5" fill="#ff554c"/><circle cx="34" cy="15" r="5" fill="#ffd91a"/><circle cx="50" cy="15" r="5" fill="#59edb0"/><text class="number-word white" x="200" y="22" font-size="21" translate="no">hello.py</text><text class="mono" x="200" y="70" font-size="32" translate="no">print("Hello")</text><g class="hopper"><use href="#duck" x="70" y="102" width="182" height="182"/></g><g class="point"><path d="M232 157h44m-15 -15 15 15 -15 15" stroke="currentColor" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+    </svg>
+    <button class="action-btn">Show code</button>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-3">
+    <h2>Where can you find source code?</h2>
+    <div class="big-paper">
+      <button class="paper-line" data-side="0" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#file" x="0" y="0" width="100" height="100"/></svg><b>Python</b></button>
+      <button class="paper-line" data-side="1" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#file" x="0" y="0" width="100" height="100"/></svg><b>JavaScript</b></button>
+      <button class="paper-line" data-side="2" aria-pressed="false"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#file" x="0" y="0" width="100" height="100"/></svg><b>Rust</b></button>
+    </div>
+    <svg class="scene" viewBox="0 0 400 121" role="img" aria-label="Open a file to see a code snippet.">
+      <g class="idle"><use href="#editor" x="144" y="0" width="112" height="112"/></g><g class="option side-0"><rect x="1" y="3" width="398" height="93" rx="14" fill="#343746"/><rect x="4" y="32" width="392" height="61" rx="10" fill="#151921"/><circle cx="18" cy="18" r="5" fill="#ff554c"/><circle cx="34" cy="18" r="5" fill="#ffd91a"/><circle cx="50" cy="18" r="5" fill="#59edb0"/><text class="number-word white" x="200" y="25" font-size="21" translate="no">hello.py · snippet</text><text class="mono" x="200" y="71" font-size="30" translate="no">print("Hello")</text></g>
+      <g class="option side-1"><rect x="1" y="3" width="398" height="93" rx="14" fill="#343746"/><rect x="4" y="32" width="392" height="61" rx="10" fill="#151921"/><circle cx="18" cy="18" r="5" fill="#ff554c"/><circle cx="34" cy="18" r="5" fill="#ffd91a"/><circle cx="50" cy="18" r="5" fill="#59edb0"/><text class="number-word white" x="200" y="25" font-size="21" translate="no">hello.js · snippet</text><text class="mono" x="200" y="71" font-size="30" translate="no">console.log("Hello")</text></g>
+      <g class="option side-2"><rect x="1" y="3" width="398" height="93" rx="14" fill="#343746"/><rect x="4" y="32" width="392" height="61" rx="10" fill="#151921"/><circle cx="18" cy="18" r="5" fill="#ff554c"/><circle cx="34" cy="18" r="5" fill="#ffd91a"/><circle cx="50" cy="18" r="5" fill="#59edb0"/><text class="number-word white" x="200" y="25" font-size="21" translate="no">main.rs · snippet</text><text class="mono" x="200" y="71" font-size="30" translate="no">println!("Hello");</text></g>
+    </svg>
+    <p aria-live="polite">Tap the lines</p>
+  </section>
+
+  <section id="card-4">
+    <h2>Code or result?</h2>
+    <svg class="scene" viewBox="0 0 400 250" role="img" aria-label="The code prints Hello in the terminal.">
+      <g class="from"><rect x="1" y="0" width="398" height="91" rx="14" fill="#343746"/><rect x="4" y="29" width="392" height="59" rx="10" fill="#151921"/><circle cx="18" cy="15" r="5" fill="#ff554c"/><circle cx="34" cy="15" r="5" fill="#ffd91a"/><circle cx="50" cy="15" r="5" fill="#59edb0"/><text class="number-word white" x="200" y="22" font-size="21" translate="no">hello.py</text><text class="mono" x="200" y="66" font-size="28" translate="no">print("Hello")</text></g><g class="down"><path d="M178 121h44m-15 -15 15 15 -15 15" stroke="currentColor" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g><g class="to"><rect x="1" y="153" width="398" height="91" rx="14" fill="#343746"/><rect x="4" y="182" width="392" height="59" rx="10" fill="#151921"/><circle cx="18" cy="168" r="5" fill="#ff554c"/><circle cx="34" cy="168" r="5" fill="#ffd91a"/><circle cx="50" cy="168" r="5" fill="#59edb0"/><text class="number-word white" x="200" y="175" font-size="21" translate="no">Terminal</text><text class="mono output" x="200" y="219" font-size="28" translate="no">Hello</text></g>
+    </svg>
+    <div class="switch">
+      <button data-side="0" aria-pressed="false">Code</button>
+      <button data-side="1" aria-pressed="false">Result</button>
+    </div>
+    <p id="card-4-text" aria-live="polite"></p>
+  </section>
+
+  <section id="card-5" class="box-closed">
+    <h2>Which one is source code?</h2>
+    <svg class="scene" viewBox="-80 -40 560 426" aria-hidden="true">
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="box-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <g class="flying-thing"><use href="#file" x="-30" y="76" width="118" height="118"/></g>
+      <g class="flying-thing"><use href="#editor" x="66" y="-36" width="118" height="118"/></g>
+      <g class="flying-thing"><use href="#picture" x="314" y="66" width="118" height="118"/></g>
+      <use href="#box-front"/>
+      <text class="number-word ink" x="203" y="323" font-size="42">?</text>
+      <g class="box-lid"><use href="#box-lid"/></g>
+    </svg>
+    <div class="answers side-by-side">
+      <button id="wrong-answer" data-feedback="Nope. That&#x27;s a picture of the result."><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#picture" x="0" y="0" width="100" height="100"/></svg>Screenshot</button>
+      <button id="right-answer" data-feedback="Right! It contains programming instructions."><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#file" x="0" y="0" width="100" height="100"/></svg>Python file</button>
+    </div>
+    <p aria-live="polite"></p>
+  </section>
+
+  <section id="card-6">
+    <svg class="scene" viewBox="0 70 400 316" role="img" aria-label="A happy duck in its box">
+      <circle cx="200" cy="216" r="176"/>
+      <use href="#box-back"/>
+      <g clip-path="url(#box-walls)"><g class="happy-duck"><use href="#duck" x="70" y="25" width="260" height="256"/></g></g>
+      <use href="#box-front"/>
+      <use href="#editor" x="161" y="276" width="66" height="66"/>
+    </svg>
+    <h2>Source code = human-readable program instructions</h2>
+    <div class="last-buttons">
+      <a class="big-link" href="../compiler/index.html">Next: What is a compiler?</a>
+      <button id="play-again">Play again</button>
+    </div>
+  </section>
+
+</main>
+
+<div id="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<button id="next-button" aria-label="Next">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+</body>
+</html>
