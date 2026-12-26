@@ -123,6 +123,7 @@ You do not need to install or run anything yourself.
 - [Part 25](https://shrek696.github.io/DuckExplains-25/): firewalls, network traffic, ports, rules and traffic directions
 - [Part 26](https://shrek696.github.io/DuckExplains-26/): antivirus
 - [Part 27](https://shrek696.github.io/DuckExplains-27/): social engineering
+- [Part 28 — Advanced IT Reading Challenge](https://shrek696.github.io/DuckExplains-28/)
 
 ---
 
