@@ -121,6 +121,7 @@ You do not need to install or run anything yourself.
 - [Part 23](https://shrek696.github.io/DuckExplains-23/): password security
 - [Part 24](https://shrek696.github.io/DuckExplains-24/): how encryption works
 - [Part 25](https://shrek696.github.io/DuckExplains-25/): firewalls, network traffic, ports, rules and traffic directions
+- [Part 26](https://shrek696.github.io/DuckExplains-26/): antivirus
 
 ---
 
