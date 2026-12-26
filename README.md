@@ -115,6 +115,7 @@ You do not need to install or run anything yourself.
 - [Part 17](https://shrek696.github.io/DuckExplains-17/): how websites talk to servers
 - [Part 18](https://shrek696.github.io/DuckExplains-18/): how databases work
 - [Part 19](https://shrek696.github.io/DuckExplains-19/): how the internet works
+- [Part 21](https://shrek696.github.io/DuckExplains-21/): cybersecurity, assets, threats, vulnerabilities and risk
 
 ---
 
