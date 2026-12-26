@@ -113,6 +113,7 @@ You do not need to install or run anything yourself.
   local storage and sessions
 - [Part 16](https://shrek696.github.io/DuckExplains-16/): how code becomes an app
 - [Part 17](https://shrek696.github.io/DuckExplains-17/): how websites talk to servers
+- [Part 18](https://shrek696.github.io/DuckExplains-18/): how databases work
 
 ---
 
